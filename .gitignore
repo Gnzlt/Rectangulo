@@ -1,0 +1,6 @@
+build/
+logo-original.png
+.DS_Store
+# The release signing key. Never commit it.
+signing/
+*.p12
